@@ -3,7 +3,7 @@
  "package": "tableaudocumentapi",
  "version": "1.0.0",
  "title": "مكتبة tableaudocumentapi للغة APL",
- "description": "مكتبة tableaudocumentapi للغة APL. كلمات عربية للغة APL تلف حزمة tableaudocumentapi.",
+ "description": "قراءة ملفات Tableau وتعديلها بأسماء عربية: المصادر والاتصالات.",
  "entry": "tableaudocumentapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
